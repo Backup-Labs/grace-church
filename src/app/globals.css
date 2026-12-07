@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #14213d;
+  --navy-mid: #1c2c4d;
+  --navy-line: #2e4270;
+  --accent: #c9a227;
+  --accent-ink: #7a5c00;
+  --muted: #4a5568;
+  --soft: #d5dce8;
+  --line: #e2e8f0;
+  --wash: #f5f7fa;
+  --white: #ffffff;
+  --background: var(--wash);
+  --foreground: var(--navy);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy: var(--navy);
+  --color-navy-mid: var(--navy-mid);
+  --color-navy-line: var(--navy-line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-muted: var(--muted);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-wash: var(--wash);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 35%, transparent);
+  color: var(--navy);
+}
+
+main section[id] {
+  scroll-margin-top: 5rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
