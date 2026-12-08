@@ -5,11 +5,11 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "npx wrangler dev",
+    "deploy": "npm run build && npx wrangler deploy",
     "lint": "eslint"
   },
   "dependencies": {
-    "@next/swc-win32-x64-msvc": "^16.5.1",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
